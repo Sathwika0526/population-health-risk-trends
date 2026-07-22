@@ -1,0 +1,25 @@
+# Generated data & database (reproducible via `make all`)
+data/*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Generated analysis outputs
+outputs/*.csv
+outputs/summary.md
+
+# Power BI dataset CSVs are COMMITTED (they're the BI handoff) -- but ignore
+# Power BI temp files
+*.pbix.tmp
+.pbi/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

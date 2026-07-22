@@ -1,0 +1,5 @@
+risk_tier,tier_sort,outreach_sla_days
+Critical,1,7
+High,2,14
+Moderate,3,45
+Low,4,180

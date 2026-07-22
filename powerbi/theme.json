@@ -1,0 +1,15 @@
+{
+  "name": "Population Health",
+  "dataColors": ["#C0392B", "#E67E22", "#F1C40F", "#27AE60", "#2980B9", "#8E44AD", "#16A085", "#7F8C8D"],
+  "background": "#FFFFFF",
+  "foreground": "#2C3E50",
+  "tableAccent": "#2980B9",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontSize": 12, "fontColor": "#2C3E50", "bold": true }],
+        "background": [{ "transparency": 0 }]
+      }
+    }
+  }
+}
